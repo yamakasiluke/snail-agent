@@ -1,0 +1,7 @@
+# Dev files not needed in npm package
+tests/
+vitest.config.js
+.c8rc.json
+.github/
+*.log
+.env

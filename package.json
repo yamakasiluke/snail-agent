@@ -1,0 +1,46 @@
+{
+  "name": "snail-agent",
+  "version": "1.0.0",
+  "description": "A minimal, extensible code agent framework for building autonomous developer agents.",
+  "main": "index.js",
+  "bin": {
+    "snail-agent": "./ink-terminal-cli.jsx"
+  },
+  "scripts": {
+    "dev": "tsx ink-terminal-cli.jsx",
+    "test": "vitest --run",
+    "test:watch": "vitest watch",
+    "test:ui": "vitest --ui",
+    "test:coverage": "c8 vitest run",
+    "test:update": "vitest -u",
+    "test:clean": "rimraf tests/__snapshots__ coverage && vitest --run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yamakasiluke/snail-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yamakasiluke/snail-agent/issues"
+  },
+  "type": "module",
+  "homepage": "https://github.com/yamakasiluke/snail-agent#readme",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3",
+    "execa": "^8.0.0",
+    "ink": "^6.4.0",
+    "ink-testing-library": "^3.0.0",
+    "openai": "^6.7.0",
+    "react": "^19.2.0",
+    "tsx": "^4.20.6",
+    "vitest": "^2.1.0"
+  },
+  "devDependencies": {
+    "@vitest/ui": "2.1.9",
+    "c8": "^10.1.3"
+  }
+}

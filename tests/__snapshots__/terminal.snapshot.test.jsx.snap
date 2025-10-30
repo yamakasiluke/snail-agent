@@ -1,0 +1,83 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Ink Terminal snapshot > matches the initial UI layout 1`] = `
+"
+  ERROR Element type is invalid: expected a string (for built-in components) or a class/function
+       (for composite components) but got: undefined. You likely forgot to export your component
+       from the file it's defined in, or you might have mixed up default and named imports.
+
+ node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconciler/cjs/react-re
+ conciler.development.js:14015:28
+
+ 14012:               (resolvedType +=
+ 14013:                 "\\n\\nCheck the render method of \`" + fiberTag + "\`.");
+ 14014:             fiberTag = 29;
+ 14015:             pendingProps = Error(
+ 14016:               "Element type is invalid: expected a string (for built-in components) or a
+       class/function (for composite components) but got: " +
+ 14017:                 (pendingProps + "." + resolvedType)
+ 14018:             );
+
+ -createFiberFromTypeAn (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react
+  Props                -reconciler/cjs/react-reconciler.development.js:14015:28)
+ -createFiberFromEle (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-re
+  ent               conciler/cjs/react-reconciler.development.js:14029:14)
+ -reconcileChildFiber (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-r
+  Impl               econciler/cjs/react-reconciler.development.js:5515:31)
+ - (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconciler/cjs/react
+  -reconciler.development.js:5693:33)
+ -reconcileChild (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconc
+  en            iler/cjs/react-reconciler.development.js:6197:13)
+ -beginWor (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconciler/c
+          js/react-reconciler.development.js:8388:13)
+ -runWithFiberIn (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconc
+  EV            iler/cjs/react-reconciler.development.js:1738:13)
+ -performUnitOfW (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconc
+  rk            iler/cjs/react-reconciler.development.js:12834:22)
+ -workLoopSyn (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconcile
+             r/cjs/react-reconciler.development.js:12644:41)
+ -renderRootSy (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconcil
+  c           er/cjs/react-reconciler.development.js:12624:11)
+"
+`;
+
+exports[`Ink Terminal snapshot > updates after user input 1`] = `
+"
+  ERROR Element type is invalid: expected a string (for built-in components) or a class/function
+       (for composite components) but got: undefined. You likely forgot to export your component
+       from the file it's defined in, or you might have mixed up default and named imports.
+
+ node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconciler/cjs/react-re
+ conciler.development.js:14015:28
+
+ 14012:               (resolvedType +=
+ 14013:                 "\\n\\nCheck the render method of \`" + fiberTag + "\`.");
+ 14014:             fiberTag = 29;
+ 14015:             pendingProps = Error(
+ 14016:               "Element type is invalid: expected a string (for built-in components) or a
+       class/function (for composite components) but got: " +
+ 14017:                 (pendingProps + "." + resolvedType)
+ 14018:             );
+
+ -createFiberFromTypeAn (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react
+  Props                -reconciler/cjs/react-reconciler.development.js:14015:28)
+ -createFiberFromEle (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-re
+  ent               conciler/cjs/react-reconciler.development.js:14029:14)
+ -reconcileChildFiber (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-r
+  Impl               econciler/cjs/react-reconciler.development.js:5515:31)
+ - (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconciler/cjs/react
+  -reconciler.development.js:5693:33)
+ -reconcileChild (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconc
+  en            iler/cjs/react-reconciler.development.js:6197:13)
+ -beginWor (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconciler/c
+          js/react-reconciler.development.js:8388:13)
+ -runWithFiberIn (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconc
+  EV            iler/cjs/react-reconciler.development.js:1738:13)
+ -performUnitOfW (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconc
+  rk            iler/cjs/react-reconciler.development.js:12834:22)
+ -workLoopSyn (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconcile
+             r/cjs/react-reconciler.development.js:12644:41)
+ -renderRootSy (node_modules/.pnpm/react-reconciler@0.32.0_react@19.2.0/node_modules/react-reconcil
+  c           er/cjs/react-reconciler.development.js:12624:11)
+"
+`;
