@@ -1,7 +1,7 @@
 import React from "react";
 import { describe, it, expect } from "vitest";
 import { render } from "ink-testing-library";
-import Terminal from "../ink-terminal-cli.jsx";
+import { Terminal } from "../Terminal.jsx";
 
 describe("Ink Terminal UI", () => {
   it("renders startup message", () => {

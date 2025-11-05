@@ -1,0 +1,22 @@
+context
+1.prompt
+2.request
+3.response
+
+do action
+
+seperatte code in core and cli
+check gemini and cline
+design structure
+make a road plan
+
+coder
+input instruction,
+output code,
+
+muiltiple llm result
+COT, TOT, and others
+
+message
+
+task

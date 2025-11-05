@@ -5,11 +5,12 @@ export default defineConfig({
     test: {
         globals: true,               // no need to import describe/it/expect
         environment: "node",         // or "jsdom" if testing browser DOM
-        include: ["tests/**/*.test.{js,jsx}"],
+        include: ["tests/**/*.test.{js,jsx,ts,tsx}", "**/tests/**/*.test.{js,jsx,ts,tsx}"],
         exclude: ["node_modules", "dist"],
         coverage: {
-            provider: "c8",
+            provider: "v8",
             reporter: ["text", "html", "lcov"],
+            reportsDirectory: './coverage',
             exclude: [
                 "tests/**",
                 "node_modules/**",

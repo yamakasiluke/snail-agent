@@ -2,7 +2,7 @@
 import React from "react";
 import { render } from "ink";
 import { Command } from "commander";
-import { Terminal } from "./Terminal.jsx"; // your main Ink component
+import { Terminal } from "./packages/cli/Terminal.jsx"; // your main Ink component
 import pkg from "./package.json" assert { type: "json" };
 
 const program = new Command();

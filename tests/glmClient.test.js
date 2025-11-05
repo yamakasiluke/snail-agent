@@ -1,6 +1,6 @@
 import { describe, it, expect, vi } from "vitest";
 import axios from "axios";
-import { GLMClient } from "../glmClient.js";
+import { GLMClient } from "../packages/core/llm/glmClient.js";
 
 vi.mock("axios");
 
